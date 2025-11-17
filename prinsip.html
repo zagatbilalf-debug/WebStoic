@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stoic dan Politik Yunani</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: #000;
+      background-color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #000;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+     width: 40px;
+      height: 40px;
+      background: url('Assets/21.png') center/cover no-repeat;
+      border-radius: 50%;
+    }
+
+    .nav-links, .nav-right {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav-links a, .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover, .nav-right a:hover {
+      text-decoration: underline;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #111;
+      min-width: 150px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+      border-radius: 4px;
+      z-index: 20;
+    }
+
+    .dropdown-content a {
+      color: white;
+      padding: 10px 12px;
+      display: block;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Header Section */
+    .header {
+      padding: 60px 40px 20px 40px;
+    }
+
+    .header h1 {
+      font-size: 36px;
+      font-weight: 800;
+      border-left: 6px solid #000;
+      padding-left: 12px;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    /* Multi-column content */
+    .content {
+      padding: 20px 40px 80px;
+      column-count: 4;
+      column-gap: 40px;
+      text-align: justify;
+      font-size: 14px;
+    }
+
+    @media (max-width: 1200px) {
+      .content {
+        column-count: 3;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .content {
+        column-count: 2;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .content {
+        column-count: 1;
+      }
+      .header h1 {
+        font-size: 28px;
+      }
+    }
+
+    /* Footer */
+    footer {
+      background: #000;
+      color: white;
+      padding: 40px 20px;
+      margin-top: 60px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .footer-section h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-section ul li {
+      margin: 5px 0;
+    }
+
+    .footer-section ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    .footer-section ul li a:hover {
+      color: white;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .circle {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      background: url('https://picsum.photos/40?blur=2') center/cover no-repeat;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"></div>
+    <ul class="nav-links">
+       <li><a href="home.html">Home</a></li>
+      
+      <!-- Dropdown About -->
+      <li class="dropdown">
+        <a href="#">About ▾</a>
+        <div class="dropdown-content">
+          <a href="awal.html">Awal</a>
+          <a href="Etika.html">Prinsip Utama Stoicisme</a>
+          <a href="tokoh.html">Tokoh Stoicisme</a>
+          <a href="implem.html">Implementasi Stoicisme</a>
+          <a href="terminologi.html">Terminologi</a>
+          <a href="prinsip.html">Etika</a>
+          <a href="politik.html">Politik Yunani & Stoicisme</a>
+        </div>
+      </li>
+      
+      <li><a href="quote.html">Quote</a></li>
+      <li><a href="library.html">Library</a></li>
+    </ul>
+    <ul class="nav-right">
+      <li><a href="note.html">Note</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <section class="header">
+    <h1>Etika<br>Dalam Stoicisme</h1>
+  </section>
+
+  <!-- Multi-column Content -->
+  <section class="content">
+    <p>
+      Etika merupakan inti dari ajaran Stoikisme. Jika metafisika berbicara tentang alam semesta dan logika berbicara tentang cara berpikir yang benar, maka etika Stoik berbicara tentang bagaimana manusia seharusnya hidup. Bagi para Stoik, filsafat bukan sekadar teori abstrak atau wacana intelektual, melainkan pedoman praktis untuk mencapai kebajikan dan ketenangan batin.
+    </p>
+    <p>
+      Stoikisme memandang bahwa tujuan akhir hidup manusia adalah mencapai eudaimonia — kebahagiaan sejati atau kesejahteraan jiwa. Namun kebahagiaan dalam pandangan Stoik sangat berbeda dari kesenangan yang bersifat sementara. Kebahagiaan sejati bukan terletak pada harta, kekuasaan, atau pujian, melainkan pada keadaan batin yang tenang karena seseorang hidup selaras dengan kebajikan (arete).
+    </p>
+    <p>
+     Dalam kerangka ini, etika Stoik berakar pada pandangan bahwa alam semesta memiliki tatanan rasional yang disebut Logos. Semua makhluk hidup, termasuk manusia, merupakan bagian dari tatanan itu. Maka, hidup yang baik adalah hidup yang selaras dengan alam dan dengan akal. Artinya, seseorang harus bertindak dengan rasional, adil, dan penuh kesadaran terhadap perannya di dalam dunia.
+
+Marcus Aurelius, kaisar sekaligus filsuf Stoik, menulis dalam Meditations:
+    </p>
+    <p>
+      “Kehidupan yang baik tidak membutuhkan hal-hal besar; ia hanya membutuhkan pikiran yang jernih, hati yang adil, dan tindakan yang sesuai dengan alam.”
+    </p>
+    <p>Dalam etika Stoik, segala tindakan moral dinilai berdasarkan apakah tindakan itu sesuai dengan kebajikan atau tidak. Ada empat kebajikan utama yang menjadi fondasi moral mereka: kebijaksanaan, keberanian, keadilan, dan pengendalian diri. Keempatnya bukan hanya nilai ideal, melainkan latihan hidup sehari-hari.</p>
+<p>Kebijaksanaan (Sophia) adalah kemampuan untuk berpikir jernih dan mengenali apa yang benar dan salah, apa yang baik dan buruk, serta apa yang pantas dilakukan dalam situasi tertentu. Keberanian (Andreia) adalah keteguhan hati untuk menghadapi kesulitan, penderitaan, atau kematian tanpa takut. Keadilan (Dikaiosyne) berarti memperlakukan orang lain dengan hormat dan menjalankan kewajiban sosial dengan adil. Sedangkan Pengendalian diri (Sophrosyne) adalah kemampuan menahan dorongan berlebihan dan menjaga keseimbangan antara keinginan dan akal.</p>
+<p>Dalam kehidupan sehari-hari, etika Stoik diwujudkan melalui latihan mental dan moral. Para Stoik melatih diri untuk memisahkan hal-hal yang berada di bawah kendali mereka dari hal-hal yang tidak. Dengan memahami batas kendali ini, seseorang belajar untuk tidak dikuasai oleh emosi negatif seperti marah, takut, atau iri hati. Mereka tidak menolak emosi, tetapi mengubah cara menanggapinya. Dengan begitu, seseorang tidak menjadi korban perasaannya sendiri, melainkan tuan atas dirinya.</p>
+<p>Etika Stoik juga menekankan kemanusiaan universal. Karena semua manusia dianggap bagian dari tatanan kosmik yang sama, maka setiap orang memiliki nilai moral yang setara. Gagasan ini melahirkan konsep awal tentang cosmopolitanism — pandangan bahwa setiap manusia adalah warga dunia, bukan sekadar anggota suatu negara atau kelompok. Dari sinilah muncul nilai moral seperti solidaritas, kepedulian, dan tanggung jawab sosial yang menjadi dasar dari etika Stoik.</p>  
+<p>Bagi para Stoik, kehidupan moral tidak bisa dipisahkan dari penerimaan terhadap takdir. Apa pun yang terjadi dalam hidup harus diterima dengan lapang dada, karena semuanya merupakan bagian dari rencana alam. Namun penerimaan ini bukan bentuk kepasrahan pasif. Seorang Stoik tetap berbuat baik, tetap berjuang, dan tetap menjalankan kewajibannya — hanya saja tanpa keluhan, tanpa kebencian, dan tanpa kehilangan ketenangan batin.</p>
+<p>Dengan demikian, etika dalam Stoikisme bukan sekadar kumpulan peraturan moral, tetapi seni hidup yang rasional dan penuh kesadaran. Etika ini mengajarkan bahwa manusia yang baik bukanlah yang hidup tanpa kesulitan, tetapi yang tetap menjaga kebajikan di tengah kesulitan. Stoikisme meyakini bahwa dunia luar mungkin tidak bisa dikendalikan, tetapi integritas moral selalu berada di tangan kita sendiri.</p>
+<p>Seneca pernah menulis, “Tidak ada angin yang baik bagi pelaut yang tidak tahu ke mana ia akan berlayar.” Etika Stoik memberikan arah itu — kompas yang menuntun manusia menuju pelayaran hidup yang tenang, terarah, dan bermakna.</p>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+         <h3>Self Treatment</h3>
+        <ul>
+          <li><a href="https://share.google/S1iGRQWi5PnxSpY4X">Quotes</a></li>
+          <li><a href="https://share.google/0SoReeLYmrIL4HcDB">Journal</a></li>
+          <li><a href="emosi.html">Emotion</a></li>
+          <li><a href="https://share.google/E9Td4GMqYvGXYUnq0">To Confide</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Tentang Lainnya</h3>
+        <ul>
+          <li><a href="https://share.google/p1vi37iAMvdIAjjX1">Tokoh Masa Sekarang</a></li>
+          <li><a href="https://share.google/qiTwk0tiFtjav94WD">Implementasi Stoicisme Di Masa Sekarang</a></li>
+          <li><a href="https://share.google/7cFbtyfp0rNYIKgIJ">Studi Kasus</a></li>
+          <li><a href="https://share.google/CJbMGdfbSgYSFnf5h">Manfaat</a></li>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

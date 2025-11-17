@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stoic dan Politik Yunani</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: #000;
+      background-color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #000;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+     width: 40px;
+      height: 40px;
+      background: url('Assets/21.png') center/cover no-repeat;
+      border-radius: 50%;
+    }
+
+    .nav-links, .nav-right {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav-links a, .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover, .nav-right a:hover {
+      text-decoration: underline;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #111;
+      min-width: 150px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+      border-radius: 4px;
+      z-index: 20;
+    }
+
+    .dropdown-content a {
+      color: white;
+      padding: 10px 12px;
+      display: block;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Header Section */
+    .header {
+      padding: 60px 40px 20px 40px;
+    }
+
+    .header h1 {
+      font-size: 36px;
+      font-weight: 800;
+      border-left: 6px solid #000;
+      padding-left: 12px;
+      line-height: 1.2;
+      margin-bottom: 30px;
+    }
+
+    /* Cards container */
+    .cards-container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 0 40px 80px 40px;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 200px;
+      max-width: 230px;
+      background: #111;
+      color: #fff;
+      padding: 20px;
+      border-radius: 4px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+    }
+
+    .card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: #ddd;
+      text-align: justify;
+    }
+
+    /* Footer */
+    footer {
+      background: #000;
+      color: white;
+      padding: 40px 20px;
+      margin-top: 40px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .footer-section h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-section ul li {
+      margin: 5px 0;
+    }
+
+    .footer-section ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    .footer-section ul li a:hover {
+      color: white;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .circle {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      background: url('https://picsum.photos/40?blur=2') center/cover no-repeat;
+    }
+
+    /* Responsive */
+    @media (max-width: 1100px) {
+      .cards-container {
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .cards-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .card {
+        max-width: 90%;
+      }
+
+      .header h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"></div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      
+      <!-- Dropdown About -->
+      <li class="dropdown">
+        <a href="#">About ▾</a>
+        <div class="dropdown-content">
+         <a href="awal.html">Awal</a>
+          <a href="Etika.html">Prinsip Utama Stoicisme</a>
+          <a href="tokoh.html">Tokoh Stoicisme</a>
+          <a href="implem.html">Implementasi Stoicisme</a>
+          <a href="terminologi.html">Terminologi</a>
+          <a href="prinsip.html">Etika</a>
+          <a href="politik.html">Politik Yunani & Stoicisme</a>
+        </div>
+      </li>
+      
+      <li><a href="quote.html">Quote</a></li>
+      <li><a href="library.html">Library</a></li>
+    </ul>
+    <ul class="nav-right">
+      <li><a href="note.html">Note</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <section class="header">
+    <h1>Prinsip Utama<br>Stoicisme</h1>
+  </section>
+
+  <!-- Cards Section -->
+  <section class="cards-container">
+    <div class="card">
+      <h3>Kendali Diri (The Dichotomy of Control)</h3>
+      <p>Prinsip paling mendasar dalam Stoicisme adalah memahami apa yang bisa kita kendalikan dan apa yang tidak. Kita bisa mengendalikan pikiran, keputusan, dan tindakan kita — tetapi kita tidak bisa mengendalikan cuaca, opini orang lain, atau hasil akhir dari usaha kita. Banyak penderitaan muncul karena kita mencoba mengubah hal-hal yang seharusnya kita terima. Ketika seseorang mulai fokus pada apa yang bisa dikendalikan, ia menemukan ketenangan batin yang tak tergoyahkan. Seperti kata Epictetus, “It’s not what happens to you, but how you react to it that matters.”</p>
+    </div>
+
+    <div class="card">
+      <h3>Kebajikan sebagai Kebaikan Tertinggi (Virtue is the Only Good)</h3>
+      <p>Bagi para Stoik, satu-satunya hal yang benar-benar baik adalah hidup dengan kebajikan. Kebajikan mencakup empat nilai utama: kebijaksanaan, keberanian, keadilan, dan pengendalian diri. Hidup yang baik bukanlah hidup yang penuh kenyamanan atau kesenangan, tetapi hidup yang dijalani dengan integritas dan kebenaran moral. Dengan berpegang pada kebajikan, seseorang dapat tetap tenang meski di tengah kesulitan, karena ia tahu bahwa yang terpenting bukan hasil, melainkan cara ia menjalani hidupnya.</p>
+    </div>
+
+    <div class="card">
+      <h3>Hidup Selaras dengan Alam dan Akal Sehat (Living According to Nature)</h3>
+      <p>Stoicisme mengajarkan bahwa alam semesta berjalan dengan tatanan rasional — disebut Logos. Manusia, sebagai bagian dari alam, harus hidup selaras dengan tatanan ini, artinya hidup dengan kesadaran, akal sehat, dan harmoni dengan dunia sekitar. Ketika seseorang hidup sesuai dengan akal dan prinsip moral, ia berada dalam keseimbangan dengan dirinya sendiri dan dengan kehidupan itu sendiri.</p>
+    </div>
+
+    <div class="card">
+      <h3>Penerimaan dan Amor Fati (Acceptance and Love of Fate)</h3>
+      <p>Stoik sejati bukan hanya menerima nasib, tetapi juga mencintai apa pun yang terjadi — Amor Fati, “mencintai takdir.” Mereka percaya bahwa segala sesuatu yang terjadi adalah bagian dari rencana besar alam semesta dan memiliki tempatnya sendiri. Dengan mencintai takdir, kita berhenti melawan kenyataan dan mulai melihat setiap peristiwa, bahkan yang pahit, sebagai kesempatan untuk tumbuh dan memperkuat jiwa.</p>
+    </div>
+
+    <div class="card">
+      <h3>Refleksi Diri dan Kesadaran (Self-Reflection and Mindfulness)</h3>
+      <p>Para Stoik menekankan pentingnya introspeksi — mengamati pikiran, emosi, dan tindakan kita setiap hari. Marcus Aurelius menulis catatan pribadinya setiap malam dalam Meditations, bukan untuk publikasi, tapi untuk menilai dirinya sendiri: apakah hari ini ia sudah hidup dengan kebajikan? Dengan refleksi dan kesadaran diri, seseorang belajar mengenali kelemahannya, memperbaikinya, dan menjadi manusia yang lebih baik. Stoicisme mengajarkan bahwa perubahan sejati dimulai dari dalam diri.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Self Treatment</h3>
+        <ul>
+          <li><a href="https://share.google/S1iGRQWi5PnxSpY4X">Quotes</a></li>
+          <li><a href="https://share.google/0SoReeLYmrIL4HcDB">Journal</a></li>
+          <li><a href="emosi.html">Emotion</a></li>
+          <li><a href="https://share.google/E9Td4GMqYvGXYUnq0">To Confide</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Tentang Lainnya</h3>
+        <ul>
+          <li><a href="https://share.google/p1vi37iAMvdIAjjX1">Tokoh Masa Sekarang</a></li>
+          <li><a href="https://share.google/qiTwk0tiFtjav94WD">Implementasi Stoicisme Di Masa Sekarang</a></li>
+          <li><a href="https://share.google/7cFbtyfp0rNYIKgIJ">Studi Kasus</a></li>
+          <li><a href="https://share.google/CJbMGdfbSgYSFnf5h">Manfaat</a></li>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

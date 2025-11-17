@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tokoh Stoik</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: #000;
+      background-color: #fff;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #000;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      width: 40px;
+      height: 40px;
+      background: url('Assets/21.png') center/cover no-repeat;
+      border-radius: 50%;
+    }
+
+    .nav-links, .nav-right {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav-links a, .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover, .nav-right a:hover {
+      text-decoration: underline;
+    }
+
+    .dropdown { position: relative; }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #111;
+      min-width: 150px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+      border-radius: 4px;
+      z-index: 20;
+    }
+    .dropdown-content a {
+      color: white;
+      padding: 10px 12px;
+      display: block;
+      text-decoration: none;
+      font-size: 13px;
+    }
+    .dropdown:hover .dropdown-content { display: block; }
+
+    /* Header section */
+    .header {
+      padding: 40px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .header h2 {
+      border-left: 6px solid #000;
+      padding-left: 12px;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+
+    /* Section Judul Tahun */
+    .year-section {
+      padding: 20px 40px;
+    }
+
+    .year-title {
+      font-weight: bold;
+      font-size: 16px;
+      border-bottom: 1px solid #000;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+
+    /* Scroll horizontal container */
+    .scroll-container {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding-bottom: 20px;
+    }
+
+    .scroll-container::-webkit-scrollbar {
+      height: 8px;
+    }
+    .scroll-container::-webkit-scrollbar-thumb {
+      background: #ccc;
+      border-radius: 4px;
+    }
+
+    .card {
+      width: 200px;
+      min-width: 200px;
+      background: #fff;
+      border-radius: 6px;
+      overflow: hidden;
+      text-align: center;
+      flex-shrink: 0;
+      cursor: pointer;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      background-color: #f0f0f0;
+    }
+
+    .card h3 {
+      font-size: 14px;
+      margin: 10px;
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      background: #000;
+      color: white;
+      padding: 40px 20px;
+      margin-top: 40px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .footer-section h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-section ul li {
+      margin: 5px 0;
+    }
+
+    .footer-section ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .circle {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      background: url('https://picsum.photos/40?blur=2') center/cover no-repeat;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"></div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      
+      <!-- Dropdown About -->
+      <li class="dropdown">
+        <a href="#">About ▾</a>
+        <div class="dropdown-content">
+          <a href="awal.html">Awal</a>
+          <a href="Etika.html">Prinsip Utama Stoicisme</a>
+          <a href="tokoh.html">Tokoh Stoicisme</a>
+          <a href="implem.html">Implementasi Stoicisme</a>
+          <a href="terminologi.html">Terminologi</a>
+          <a href="prinsip.html">Etika</a>
+          <a href="politik.html">Politik Yunani & Stoicisme</a>
+        </div>
+      </li>
+      
+      <li><a href="quote.html">Quote</a></li>
+      <li><a href="library.html">Library</a></li>
+    </ul>
+    <ul class="nav-right">
+      <li><a href="note.html">Note</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <div class="header">
+    <h2>Tokoh-Tokoh<br>Stoicisme</h2>
+  </div>
+
+  <!-- Bagian 1: 350–50 SM (8 tokoh) -->
+  <section class="year-section">
+    <div class="year-title">350—50 SM</div>
+    <div class="scroll-container">
+      <div class="card" onclick="location.href='zeno.html'"><img src="Assets/zeno.webp" alt=""><h3>Zeno of Citium</h3></div>
+      <div class="card" onclick="location.href='cleanthes.html'"><img src="Assets/Cleanthes_from_L._Annaei_Senecae_philosophi_Opera,_1605,_title_page_detail.png" alt=""><h3>Cleanthes</h3></div>
+      <div class="card" onclick="location.href='chryppus.html'"><img src="Assets/500px-Chrysippos_BM_1846.jpg" alt=""><h3>Chrysippus</h3></div>
+      <div class="card" onclick="location.href='diogenes.html'"><img src="Assets/250px-Diogenes-statue-Sinop-enhanced.jpg" alt=""><h3>Diogenes</h3></div>
+      <div class="card" onclick="location.href='panaetius.html'"><img src="Assets/Panaetius_Nuremberg_Chronicle.jpg" alt=""><h3>Panaetius</h3></div>
+      <div class="card" onclick="location.href='posidonius.html'"><img src="Assets/Posidonius_Nuremberg_Chronicle.jpg" alt=""><h3>Posidonius</h3></div>
+      <div class="card" onclick="location.href='antipater.html'"><img src="Assets/Antipater.png" alt=""><h3>Antipater</h3></div>
+      <div class="card" onclick="location.href='boethus.html'"><img src="Assets/images.jpeg" alt=""><h3>Boethus</h3></div>
+    </div>
+  </section>
+
+  <!-- Bagian 2: 50 SM–150 M (4 tokoh) -->
+  <section class="year-section">
+    <div class="year-title">50 SM—150 M</div>
+    <div class="scroll-container">
+      <div class="card"  onclick="location.href='seneca.html'"><img src="Assets/Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07 - Salin.jpg" alt=""><h3>Seneca</h3></div>
+      <div class="card"  onclick="location.href='epictetus.html'"><img src="Assets/Epicteti_Enchiridion_Latinis_versibus_adumbratum_(Oxford_1715)_frontispiece - Salin.jpg" alt=""><h3>Epictetus</h3></div>
+      <div class="card"  onclick="location.href='rufus.html'"><img src="Assets/images (1) - Salin.jpeg" alt=""><h3>Museonius Rufus</h3></div>
+      <div class="card"  onclick="location.href='lucius.html'"><img src="Assets/images (2) - Salin.jpeg" alt=""><h3>Lucius Annaeus Cornutus</h3></div>
+    </div>
+  </section>
+
+  <!-- Bagian 3: 150–350 M (4 tokoh) -->
+  <section class="year-section">
+    <div class="year-title">150—350 M</div>
+    <div class="scroll-container">
+      <div class="card" onclick="location.href='tokoh2.html'"><img src="Assets/1marcus.avif" alt=""><h3>Marcus Aurelius</h3></div>
+      <div class="card"  onclick="location.href='claudius.html'"><img src="Assets/Septimius_Severus_Glyptothek_Munich_357.jpg" alt=""><h3>Claudius Severus</h3></div>
+      <div class="card"  onclick="location.href='hierocles.html'"><img src="Assets/hierocles-260x300.png" alt=""><h3>Hierocles</h3></div>
+      <div class="card"  onclick="location.href='junius.html'"><img src="Assets/quintus_junius_rusticus_from_crabbs_historical_dictionary.webp" alt=""><h3>Junius Rusticus</h3></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Self Treatment</h3>
+        <ul>
+          <li><a href="https://share.google/S1iGRQWi5PnxSpY4X">Quotes</a></li>
+          <li><a href="https://share.google/0SoReeLYmrIL4HcDB">Journal</a></li>
+          <li><a href="emosi.html">Emotion</a></li>
+          <li><a href="https://share.google/E9Td4GMqYvGXYUnq0">To Confide</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Tentang Lainnya</h3>
+        <ul>
+          <li><a href="https://share.google/p1vi37iAMvdIAjjX1">Tokoh Masa Sekarang</a></li>
+          <li><a href="https://share.google/qiTwk0tiFtjav94WD">Implementasi Stoicisme Di Masa Sekarang</a></li>
+          <li><a href="https://share.google/7cFbtyfp0rNYIKgIJ">Studi Kasus</a></li>
+          <li><a href="https://share.google/CJbMGdfbSgYSFnf5h">Manfaat</a></li>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

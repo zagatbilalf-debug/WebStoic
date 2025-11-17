@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: #000;
+      background-color: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      background: #000;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      width: 40px;
+      height: 40px;
+      background: url('Assets/21.png') center/cover no-repeat;
+      border-radius: 50%;
+    }
+
+    .nav-links, .nav-right {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav-links a, .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover, .nav-right a:hover {
+      text-decoration: underline;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #111;
+      min-width: 150px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+      border-radius: 4px;
+      z-index: 20;
+    }
+
+    .dropdown-content a {
+      color: white;
+      padding: 10px 12px;
+      display: block;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* HEADER */
+    .header {
+      padding: 60px 40px 20px 40px;
+    }
+
+    .header h1 {
+      font-size: 64px;
+      font-weight: 800;
+      margin-bottom: 40px;
+    }
+
+    /* CONTENT */
+    .library-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      padding: 0 40px 100px;
+      text-align: justify;
+    }
+
+    .library-content p {
+      font-size: 14px;
+      margin: 0;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #000;
+      color: white;
+      padding: 40px 20px;
+      margin-top: 60px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .footer-section h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-section ul li {
+      margin: 5px 0;
+    }
+
+    .footer-section ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    .footer-section ul li a:hover {
+      color: white;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .circle {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      background: url('https://picsum.photos/40?blur=2') center/cover no-repeat;
+    }
+
+    @media (max-width: 900px) {
+      .header h1 {
+        font-size: 40px;
+      }
+      .library-content {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo"></div>
+    <ul class="nav-links">
+       <li><a href="home.html">Home</a></li>
+      
+      <!-- Dropdown About -->
+      <li class="dropdown">
+        <a href="#">About ▾</a>
+        <div class="dropdown-content">
+         <a href="awal.html">Awal</a>
+          <a href="Etika.html">Prinsip Utama Stoicisme</a>
+          <a href="tokoh.html">Tokoh Stoicisme</a>
+          <a href="implem.html">Implementasi Stoicisme</a>
+          <a href="terminologi.html">Terminologi</a>
+          <a href="prinsip.html">Etika</a>
+          <a href="politik.html">Politik Yunani & Stoicisme</a>
+        </div>
+      </li>
+      
+      <li><a href="quote.html">Quote</a></li>
+      <li><a href="library.html">Library</a></li>
+    </ul>
+    <ul class="nav-right">
+      <li><a href="note.html">Note</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- HEADER -->
+  <section class="header">
+    <h1>Library</h1>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <section class="library-content">
+    <p>
+      Stoikisme, seperti banyak aliran filsafat besar dunia kuno, bertahan bukan hanya karena ajarannya yang mendalam, tetapi juga karena warisan tulisannya. “Library” dalam konteks Stoikisme bukan sekadar kumpulan buku, melainkan peninggalan intelektual dan spiritual yang menyimpan kebijaksanaan tentang bagaimana menjalani hidup dengan tenang, rasional, dan bermakna.
+
+Awal mula “perpustakaan Stoik” dapat ditelusuri ke Athena, tempat Zeno dari Citium — pendiri Stoikisme — mulai mengajar di Stoa Poikile (beranda berlukis). Di sana, Zeno dan murid-muridnya tidak hanya berdiskusi, tetapi juga menulis risalah dan catatan yang kelak menjadi fondasi pemikiran Stoik. Sayangnya, sebagian besar karya Zeno dan penerus awalnya, seperti Cleanthes dan Chrysippus, hilang ditelan waktu. Dari ribuan tulisan mereka, hanya fragmen-fragmen kecil yang masih tersisa melalui kutipan para penulis kemudian.
+
+Meski begitu, warisan Stoik tidak lenyap. Ajaran mereka diteruskan dan disistematisasi kembali oleh para filsuf Romawi yang kemudian menulis dalam bahasa Latin. Dari sinilah lahir apa yang kini disebut sebagai “perpustakaan Stoikisme klasik” — tiga karya utama yang menjadi pilar literatur Stoik dan terus dibaca hingga zaman modern:
+    </p>
+
+    <p>
+      Meditations (Marcus Aurelius)
+Buku ini bukan karya filsafat sistematis, melainkan catatan pribadi seorang kaisar. Di dalamnya, Marcus Aurelius berbicara kepada dirinya sendiri — mengingatkan untuk tetap rendah hati, sabar, dan bijaksana di tengah kekuasaan dan tekanan hidup. Meditations bukan hanya teks filsafat, tetapi panduan spiritual tentang ketenangan batin di tengah tanggung jawab besar.
+
+Letters from a Stoic / Epistulae Morales ad Lucilium (Seneca)
+Kumpulan surat Seneca kepada sahabatnya, Lucilius, ini berisi refleksi tentang waktu, kematian, kemarahan, keserakahan, dan kebajikan. Gaya tulisannya lembut namun tajam, menjadikan buku ini sebagai jembatan antara teori filsafat dan kehidupan sehari-hari. Seneca menulis bukan untuk mengajar dari menara gading, tetapi untuk menasihati dari pengalaman hidup.
+
+Discourses dan Enchiridion (Epictetus)
+Epictetus, seorang mantan budak yang kemudian menjadi guru filsafat, tidak menulis sendiri karyanya. Gagasan-gagasannya dicatat oleh muridnya, Arrian. Discourses memuat pembahasan mendalam tentang logika dan moralitas, sementara Enchiridion (yang berarti “buku pegangan”) adalah versi ringkas yang berisi pedoman praktis untuk menjalani hidup Stoik sehari-hari.
+    </p>
+
+    <p>
+      Selain ketiga karya besar ini, ada juga teks-teks minor dan fragmen filsafat dari Hierocles, Musonius Rufus, dan penulis Helenistik lainnya yang turut membangun khazanah intelektual Stoik. Keseluruhan karya ini membentuk semacam “library” filosofis — bukan dalam arti fisik, melainkan ruang pengetahuan abadi tempat manusia bisa kembali untuk mencari kebijaksanaan hidup.
+
+Namun bagi para Stoik, “library” yang sejati tidak hanya ada di rak buku, tetapi juga di dalam pikiran. Setiap pelajaran yang benar-benar dipahami dan dijalani menjadi bagian dari perpustakaan batin seseorang. Marcus Aurelius menulis bahwa filsafat sejati bukan tentang membaca banyak buku, melainkan tentang mengingat dan mempraktikkan apa yang telah dipelajari. Dalam pandangan ini, library bukan hanya tempat penyimpanan ide, tetapi juga arena latihan moral — tempat di mana pikiran dan jiwa diasah untuk menjadi lebih bijak.
+
+Di era modern, “library Stoik” terus berkembang. Banyak terjemahan baru, komentar, dan reinterpretasi muncul dari para filsuf dan psikolog kontemporer. Buku-buku seperti The Daily Stoic (Ryan Holiday) dan How to Be a Stoic (Massimo Pigliucci) menjadikan ajaran kuno ini relevan kembali di tengah dunia digital yang penuh distraksi. Library Stoik hari ini tidak lagi terbatas pada perguruan kuno di Athena atau Roma, tetapi hadir di tangan siapa pun yang mencari kedamaian dan kebijaksanaan melalui pemahaman diri.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+         <h3>Self Treatment</h3>
+        <ul>
+          <li><a href="https://share.google/S1iGRQWi5PnxSpY4X">Quotes</a></li>
+          <li><a href="https://share.google/0SoReeLYmrIL4HcDB">Journal</a></li>
+          <li><a href="emosi.html">Emotion</a></li>
+          <li><a href="https://share.google/E9Td4GMqYvGXYUnq0">To Confide</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Tentang Lainnya</h3>
+        <ul>
+          <li><a href="https://share.google/p1vi37iAMvdIAjjX1">Tokoh Masa Sekarang</a></li>
+          <li><a href="https://share.google/qiTwk0tiFtjav94WD">Implementasi Stoicisme Di Masa Sekarang</a></li>
+          <li><a href="https://share.google/7cFbtyfp0rNYIKgIJ">Studi Kasus</a></li>
+          <li><a href="https://share.google/CJbMGdfbSgYSFnf5h">Manfaat</a></li>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

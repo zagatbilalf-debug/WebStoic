@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awal Stoicisme</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: #000;
+      background-color: #fff;
+      line-height: 1.5;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #000;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      position: relative;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-left .logo {
+      width: 40px;
+      height: 40px;
+      background: url('Assets/21.png') center/cover no-repeat;
+      border-radius: 50%;
+    }
+
+    .nav-links, .nav-right {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+
+    }
+
+    .nav-links a, .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    
+    }
+
+    .nav-links a:hover, .nav-right a:hover {
+      text-decoration: underline;
+    }
+
+    /* ACTIVE LINK STYLE */
+    .nav-links a.active, .nav-right a.active {
+      color: #ffd700;
+      font-weight: 600;
+      border-bottom: 2px solid #ffd700;
+      padding-bottom: 4px;
+    }
+
+    /* Dropdown container */
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #111;
+      min-width: 150px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+      z-index: 20;
+      border-radius: 4px;
+    }
+
+    .dropdown-content a {
+      color: white;
+      padding: 10px 12px;
+      text-decoration: none;
+      display: block;
+      font-size: 13px;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #222;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Konten Utama */
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      padding: 60px 40px;
+      gap: 30px;
+    }
+
+    .content img {
+      width: 350px;
+      height: 350px;
+      background: lightgray;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .content-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .content-text h1 {
+      font-size: 52px;
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      border-left: 8px solid #000;
+      padding-left: 20px;
+    }
+
+    .content-text p {
+      font-size: 14px;
+      text-align: justify;
+      margin-bottom: 15px;
+      max-width: 850px;
+    }
+
+    /* Footer */
+    footer {
+      background: #000;
+      color: white;
+      padding: 40px 20px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .footer-section h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-section ul li {
+      margin: 5px 0;
+    }
+
+    .footer-section ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    .footer-section ul li a:hover {
+      color: white;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .circle {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      background: lightgray;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .nav-links, .nav-right {
+        display: none;
+      }
+
+      .content-text h1 {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="logo"></div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      
+      <!-- Dropdown About -->
+      <li class="dropdown">
+        <a href="#">About ▾</a>
+        <div class="dropdown-content">
+          <a href="awal.html">Awal</a>
+          <a href="Etika.html">Prinsip Utama Stoicisme</a>
+          <a href="tokoh.html">Tokoh Stoicisme</a>
+          <a href="implem.html">Implementasi Stoicisme</a>
+          <a href="terminologi.html">Terminologi</a>
+          <a href="prinsip.html">Etika</a>
+          <a href="politik.html">Politik Yunani & Stoicisme</a>
+        </div>
+      </li>
+      
+      <li><a href="quote.html">Quote</a></li>
+      <li><a href="library.html">Library</a></li>
+    </ul>
+    <ul class="nav-right">
+      <li><a href="note.html">Note</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- Konten -->
+  <section class="content">
+    <img src="Assets/15.jpg" alt="Foto Stoicisme" />
+    <div class="content-text">
+      <h1>Awal<br>Stoicisme</h1>
+      <p>Stoicisme adalah sebuah filsafat hidup yang lahir di Yunani kuno sekitar abad ke-3 sebelum masehi. Ia bukan hanya sekadar ajaran teoretis, tetapi cara berpikir dan bertindak yang membentuk karakter manusia agar tetap kuat, bijak,
+         dan tenang di tengah segala ketidakpastian hidup.
+         Stoicisme didirikan oleh Zeno dari Citium, seorang pedagang yang kehilangan segalanya dalam kecelakaan kapal. Dalam keputusasaan, ia menemukan makna baru dalam ajaran para filsuf, dan dari sana, 
+         ia mulai mengajarkan gagasan tentang bagaimana manusia dapat menemukan kebahagiaan sejati — bukan dari kekayaan atau kedudukan, tetapi dari pikiran yang terkendali dan hati yang tenang.</p>
+      <p>Zeno mengajar di beranda berlukis (Stoa Poikile) di Athena, tempat masyarakat berdiskusi dan merenung. Dari kata Stoa itulah muncul istilah “Stoicisme”. Ajaran ini kemudian disempurnakan oleh para penerusnya, seperti Cleanthes, Chrysippus, dan akhirnya mencapai puncak kejayaan di era Romawi melalui pemikir-pemikir besar seperti Seneca, Epictetus, dan Marcus Aurelius. Ketiganya bukan hanya penulis atau guru, melainkan teladan hidup — mereka membuktikan bahwa kebijaksanaan Stoik dapat diterapkan dalam segala kondisi: dari istana hingga perbudakan, dari kekuasaan hingga kesederhanaan.</p>
+      <p>Inti dari Stoicisme sederhana namun mendalam: ada hal-hal yang berada di bawah kendali kita, dan ada hal-hal yang tidak. Pikiran, emosi, dan tindakan kita termasuk yang bisa dikendalikan. Sementara nasib, opini orang lain, dan peristiwa luar tidak berada di tangan kita. Dengan memahami perbedaan ini, kita membebaskan diri dari penderitaan yang bersumber dari keinginan untuk mengontrol hal-hal yang memang di luar jangkauan. Dari sinilah muncul kedamaian sejati — bukan karena dunia menjadi mudah, tetapi karena hati kita menjadi kokoh.</p>
+      <p>Stoicisme juga menekankan bahwa kebajikan (virtue) adalah satu-satunya hal yang benar-benar baik. Hidup yang baik bukan berarti hidup yang nyaman, melainkan hidup yang selaras dengan kebajikan: kebijaksanaan, keberanian, keadilan, dan pengendalian diri. Seorang Stoik berusaha untuk selalu berpikir jernih, bertindak adil, dan tidak diperbudak oleh amarah, keserakahan, atau ketakutan. Dalam pandangan ini, penderitaan bukanlah musuh, melainkan kesempatan untuk melatih kekuatan batin dan memperdalam pemahaman tentang diri sendiri.</p>
+         <p>Salah satu gagasan paling terkenal dari Stoicisme adalah Amor Fati — “mencintai takdir”. Ajaran ini mengajak kita untuk tidak hanya menerima apa pun yang terjadi, tetapi juga mencintainya, karena setiap kejadian — baik maupun buruk — adalah bagian dari perjalanan kita menuju kebijaksanaan. Bagi seorang Stoik, kehilangan, kegagalan, atau kesulitan bukanlah akhir, melainkan guru yang mengajarkan arti ketabahan.</p>
+         <p>Dalam perjalanan sejarahnya, Stoicisme bukan sekadar filsafat untuk para pemikir. Ia adalah panduan hidup bagi siapa pun yang ingin mencapai kebebasan batin. Epictetus, misalnya, yang lahir sebagai budak, mengajarkan bahwa seseorang bisa saja terbelenggu secara fisik, tetapi pikirannya tetap bebas jika ia mampu menguasai diri. Seneca, seorang penasehat istana, menulis bahwa waktu adalah harta paling berharga yang sering disia-siakan manusia. Sementara Marcus Aurelius, seorang kaisar Romawi yang memimpin di masa penuh perang, menulis catatan pribadinya dalam Meditations — refleksi tentang ketenangan, kerendahan hati, dan penerimaan terhadap kehidupan.</p>
+         <p>Di dunia modern, ajaran Stoicisme justru menemukan bentuk baru. Banyak prinsipnya digunakan dalam bidang psikologi modern, terutama dalam terapi Cognitive Behavioral Therapy (CBT), yang mengajarkan bahwa emosi kita bukan berasal dari situasi itu sendiri, melainkan dari cara kita menafsirkan situasi tersebut. Konsep ini adalah jantung dari pemikiran Stoik.</p>
+        <p>Stoicisme kini menjadi sumber inspirasi bagi banyak orang — dari pemimpin bisnis, atlet, hingga individu yang mencari ketenangan di tengah tekanan hidup modern. Ia mengajarkan kita untuk berhenti melawan hal-hal yang di luar kendali, untuk fokus pada tindakan yang benar, dan untuk menerima kenyataan tanpa menyerah. Dalam dunia yang penuh kebisingan dan ambisi, Stoicisme menawarkan kesunyian yang kuat — sebuah ruang batin di mana seseorang dapat berdiri teguh, damai, dan sadar akan makna hidupnya.</p>
+<p>Stoicisme bukan sekadar ajaran kuno; ia adalah seni untuk hidup dengan sadar, menghadapi kehidupan apa adanya, dan tetap berbuat baik apa pun yang terjadi. Sebagaimana Marcus Aurelius pernah menulis, “The happiness of your life depends upon the quality of your thoughts.” Dan di situlah inti dari Stoicisme — bahwa ketenangan sejati hanya dapat ditemukan ketika kita belajar berpikir dengan jernih, bertindak dengan bijak, dan menerima kehidupan dengan lapang dada.</p>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+       <h3>Self Treatment</h3>
+        <ul>
+          <li><a href="https://share.google/S1iGRQWi5PnxSpY4X">Quotes</a></li>
+          <li><a href="https://share.google/0SoReeLYmrIL4HcDB">Journal</a></li>
+          <li><a href="emosi.html">Emotion</a></li>
+          <li><a href="https://share.google/E9Td4GMqYvGXYUnq0">To Confide</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Tentang Lainnya</h3>
+        <ul>
+          <li><a href="https://share.google/p1vi37iAMvdIAjjX1">Tokoh Masa Sekarang</a></li>
+          <li><a href="https://share.google/qiTwk0tiFtjav94WD">Implementasi Stoicisme Di Masa Sekarang</a></li>
+          <li><a href="https://share.google/7cFbtyfp0rNYIKgIJ">Studi Kasus</a></li>
+          <li><a href="https://share.google/CJbMGdfbSgYSFnf5h">Manfaat</a></li>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Efek logo hover
+    const logo = document.querySelector('.logo');
+    logo.addEventListener('mouseenter', () => logo.style.transform = 'scale(1.1)');
+    logo.addEventListener('mouseleave', () => logo.style.transform = 'scale(1)');
+
+    
+    links.forEach(link => {
+      const href = link.getAttribute('href');
+      if (href && current === href) {
+        link.classList.add('active');
+      }
+
+      // Jika halaman ini adalah bagian dari About
+      if (current.includes('about') || current.includes('stoicisme')) {
+        const aboutLink = document.getElementById('about-link');
+        if (aboutLink) aboutLink.classList.add('active');
+      }
+    });
+  </script>
+</body>
+</html>

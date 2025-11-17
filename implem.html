@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Implementasi Stoikisme sebagai Strategi Regulasi Emosi Negatif</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: #000;
+      background-color: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      background: #000;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      width: 40px;
+      height: 40px;
+      background: url('Assets/21.png') center/cover no-repeat;
+      border-radius: 50%;
+    }
+
+    .nav-links, .nav-right {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav-links a, .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover, .nav-right a:hover {
+      text-decoration: underline;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #111;
+      min-width: 150px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+      border-radius: 4px;
+      z-index: 20;
+    }
+
+    .dropdown-content a {
+      color: white;
+      padding: 10px 12px;
+      display: block;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* HEADER IMAGE */
+    .header-image {
+      width: 100%;
+      height: 400px;
+      background: url(Assets/17.jpg) center/cover no-repeat;
+      position: relative;
+    }
+
+    /* HEADER TITLE */
+    .header {
+      padding: 60px 40px 20px 40px;
+    }
+
+    .header h1 {
+      font-size: 36px;
+      font-weight: 800;
+      border-left: 6px solid #000;
+      padding-left: 12px;
+      line-height: 1.3;
+      margin-bottom: 30px;
+    }
+
+    /* CONTENT */
+    .content {
+      padding: 0 40px 80px;
+      font-size: 14px;
+      text-align: justify;
+      max-width: 1000px;
+    }
+
+    .content p {
+      margin-bottom: 20px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #000;
+      color: white;
+      padding: 40px 20px;
+      margin-top: 40px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .footer-section h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-section ul li {
+      margin: 5px 0;
+    }
+
+    .footer-section ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    .footer-section ul li a:hover {
+      color: white;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .circle {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      background: url('https://picsum.photos/40?blur=2') center/cover no-repeat;
+      object-fit: auto;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .header h1 {
+        font-size: 26px;
+      }
+      .content {
+        padding: 0 20px 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo"></div>
+    <ul class="nav-links">
+       <li><a href="home.html">Home</a></li>
+      
+      <!-- Dropdown About -->
+      <li class="dropdown">
+        <a href="#">About ▾</a>
+        <div class="dropdown-content">
+          <a href="awal.html">Awal</a>
+          <a href="Etika.html">Prinsip Utama Stoicisme</a>
+          <a href="tokoh.html">Tokoh Stoicisme</a>
+          <a href="implem.html">Implementasi Stoicisme</a>
+          <a href="terminologi.html">Terminologi</a>
+          <a href="prinsip.html">Etika</a>
+          <a href="politik.html">Politik Yunani & Stoicisme</a>
+        </div>
+      </li>
+      
+      <li><a href="quote.html">Quote</a></li>
+      <li><a href="library.html">Library</a></li>
+    </ul>
+    <ul class="nav-right">
+      <li><a href="note.html">Note</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- HEADER IMAGE -->
+  <div class="header-image"></div>
+
+  <!-- HEADER TITLE -->
+  <section class="header">
+    <h1>Implementasi Stoikisme sebagai<br>Strategi Regulasi Emosi Negatif</h1>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="content">
+    <p>
+      Stoikisme merupakan salah satu aliran filsafat yang menekankan pentingnya pengendalian diri, 
+      pemikiran rasional, dan penerimaan terhadap hal-hal yang berada di luar kendali manusia. 
+      Dalam konteks psikologi modern, prinsip-prinsip Stoikisme sangat relevan digunakan sebagai strategi 
+      dalam mengelola dan meregulasi emosi negatif.
+    </p>
+
+    <p>
+      Dalam kehidupan sehari-hari, manusia sering dihadapkan pada situasi yang tidak menyenangkan — 
+      seperti kegagalan, kehilangan, atau perlakuan buruk dari orang lain. Stoikisme mengajarkan bahwa 
+      emosi negatif muncul karena persepsi kita terhadap peristiwa tersebut, bukan dari peristiwanya sendiri. 
+      Dengan mengubah cara berpikir dan menilai sesuatu, kita dapat mengendalikan emosi dan mencapai ketenangan batin.
+    </p>
+
+    <p>
+      Dalam kehidupan sehari-hari, manusia tidak pernah lepas dari emosi — entah itu amarah, kecemasan, kesedihan, atau kekecewaan. Namun, yang membedakan seseorang yang bijak dari yang mudah terguncang bukanlah ada atau tidaknya emosi, melainkan bagaimana ia mengelola emosi itu. Di sinilah Stoikisme menjadi relevan: sebuah filsafat kuno yang menawarkan cara berpikir logis dan sadar dalam menghadapi tekanan batin.
+    </p>
+
+    <p>
+      Stoikisme mengajarkan bahwa emosi negatif tidak muncul dari peristiwa itu sendiri, melainkan dari penilaian kita terhadap peristiwa tersebut. Seperti kata Epictetus, “Man is disturbed not by things, but by the views he takes of them.” Ketika seseorang dimarahi, misalnya, rasa marah bukan datang dari ucapan orang lain, melainkan dari interpretasinya bahwa ia telah dihina atau direndahkan. Dengan mengubah cara kita memandang sesuatu, kita juga mengubah reaksi emosional kita terhadapnya.
+    </p>
+
+    <p>
+      Prinsip utama Stoikisme yang berperan besar dalam regulasi emosi adalah dikotomi kendali (the dichotomy of control). Ketika seseorang menyadari bahwa hanya pikirannya yang berada di bawah kendali, sedangkan hal-hal eksternal seperti sikap orang lain, hasil pekerjaan, atau keadaan hidup tidak sepenuhnya bisa ia atur, maka ia belajar untuk melepaskan beban yang tidak perlu. Ini bukan bentuk pasrah yang lemah, melainkan bentuk kebijaksanaan yang matang — kemampuan untuk fokus hanya pada hal-hal yang bisa diubah.
+    </p>
+<p>Selain itu, para Stoik melatih diri mereka melalui refleksi dan kesadaran diri (mindfulness). Marcus Aurelius, misalnya, menulis setiap malam dalam Meditations untuk menilai dirinya sendiri: apakah hari ini ia sudah hidup dengan kebajikan, atau masih dikendalikan oleh emosi? Latihan reflektif ini mirip dengan teknik modern dalam psikologi, seperti journaling atau terapi kognitif, di mana seseorang diajak untuk mengenali dan mengevaluasi pikiran negatifnya sebelum bereaksi secara impulsif.</p>
+<p>Stoikisme juga menanamkan nilai Amor Fati — mencintai takdir. Prinsip ini mengajarkan penerimaan aktif terhadap segala peristiwa yang terjadi. Dengan mencintai apa pun yang terjadi, seseorang tidak lagi menjadi korban keadaan, melainkan menjadikannya bagian dari proses pembentukan dirinya. Dalam konteks emosi negatif, ini berarti menerima rasa sakit atau kekecewaan tanpa menolaknya secara berlebihan. Emosi itu tetap hadir, tetapi tidak lagi menguasai diri.</p>
+<p>Implementasi Stoikisme sebagai strategi regulasi emosi dapat dilakukan melalui beberapa langkah sederhana namun mendalam:</p>
+<p><ul>
+  <li>Menyadari sumber emosi — berhenti sejenak untuk mengenali apa yang sebenarnya menyebabkan perasaan itu.</li>
+  <li>Membedakan antara yang bisa dan tidak bisa dikendalikan.</li>
+<li>Mengubah penilaian terhadap situasi dengan cara yang lebih rasional dan tenang.</li>
+<li>Menerima kenyataan apa adanya, tanpa melawan hal-hal yang tidak mungkin diubah.</li>
+<li>Melatih kesadaran diri setiap hari, agar reaksi emosional tidak lagi otomatis, tetapi terarah.</li>
+</ul></p>
+<p>Melalui praktik ini, seseorang tidak lagi menekan emosi negatif, tetapi mengolahnya menjadi kebijaksanaan. Ia belajar bahwa kemarahan bisa menjadi pelajaran tentang kesabaran, kecemasan bisa menjadi pengingat akan pentingnya persiapan, dan kesedihan bisa menumbuhkan empati.</p>
+<p>Dalam dunia yang penuh tekanan dan distraksi seperti sekarang, Stoikisme bukan hanya filsafat masa lampau — ia adalah strategi psikologis yang nyata, relevan, dan efektif. Dengan menerapkannya, manusia modern dapat mencapai bentuk ketenangan baru: bukan karena bebas dari emosi negatif, tetapi karena mampu menguasai diri di tengah gejolak emosi.</p> 
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Self Treatment</h3>
+        <ul>
+          <li><a href="https://share.google/S1iGRQWi5PnxSpY4X">Quotes</a></li>
+          <li><a href="https://share.google/0SoReeLYmrIL4HcDB">Journal</a></li>
+          <li><a href="emosi.html">Emotion</a></li>
+          <li><a href="https://share.google/E9Td4GMqYvGXYUnq0">To Confide</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Tentang Lainnya</h3>
+        <ul>
+          <li><a href="https://share.google/p1vi37iAMvdIAjjX1">Tokoh Masa Sekarang</a></li>
+          <li><a href="https://share.google/qiTwk0tiFtjav94WD">Implementasi Stoicisme Di Masa Sekarang</a></li>
+          <li><a href="https://share.google/7cFbtyfp0rNYIKgIJ">Studi Kasus</a></li>
+          <li><a href="https://share.google/CJbMGdfbSgYSFnf5h">Manfaat</a></li>
+        </ul>
+      </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

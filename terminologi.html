@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awal Stoicisme</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: #000;
+      background-color: #fff;
+      line-height: 1.5;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #000;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      position: relative;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-left .logo {
+     width: 40px;
+      height: 40px;
+      background: url('Assets/21.png') center/cover no-repeat;
+      border-radius: 50%;
+    }
+
+    .nav-links, .nav-right {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+
+    }
+
+    .nav-links a, .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    
+    }
+
+    .nav-links a:hover, .nav-right a:hover {
+      text-decoration: underline;
+    }
+
+    /* ACTIVE LINK STYLE */
+    .nav-links a.active, .nav-right a.active {
+      color: #ffd700;
+      font-weight: 600;
+      border-bottom: 2px solid #ffd700;
+      padding-bottom: 4px;
+    }
+
+    /* Dropdown container */
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #111;
+      min-width: 150px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+      z-index: 20;
+      border-radius: 4px;
+    }
+
+    .dropdown-content a {
+      color: white;
+      padding: 10px 12px;
+      text-decoration: none;
+      display: block;
+      font-size: 13px;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #222;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Konten Utama */
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      padding: 60px 40px;
+      gap: 30px;
+    }
+
+    .content img {
+      width: 350px;
+      height: 350px;
+      background: lightgray;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .content-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .content-text h1 {
+      font-size: 52px;
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      border-left: 8px solid #000;
+      padding-left: 20px;
+    }
+
+    .content-text p {
+      font-size: 14px;
+      text-align: justify;
+      margin-bottom: 15px;
+      max-width: 850px;
+    }
+   
+
+    /* Footer */
+    footer {
+      background: #000;
+      color: white;
+      padding: 40px 20px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .footer-section h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-section ul li {
+      margin: 5px 0;
+    }
+
+    .footer-section ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    .footer-section ul li a:hover {
+      color: white;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .circle {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      background: lightgray;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .nav-links, .nav-right {
+        display: none;
+      }
+
+      .content-text h1 {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="logo"></div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      
+      <!-- Dropdown About -->
+      <li class="dropdown">
+        <a href="#">About ▾</a>
+        <div class="dropdown-content">
+          <a href="awal.html">Awal</a>
+          <a href="Etika.html">Prinsip Utama Stoicisme</a>
+          <a href="tokoh.html">Tokoh Stoicisme</a>
+          <a href="implem.html">Implementasi Stoicisme</a>
+          <a href="terminologi.html">Terminologi</a>
+          <a href="prinsip.html">Etika</a>
+          <a href="politik.html">Politik Yunani & Stoicisme</a>
+        </div>
+      </li>
+      
+      <li><a href="quote.html">Quote</a></li>
+      <li><a href="library.html">Library</a></li>
+    </ul>
+    <ul class="nav-right">
+      <li><a href="note.html">Note</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- Konten -->
+  <section class="content">
+    <img src="Assets/17.png" alt="Foto Stoicisme" />
+    <div class="content-text">
+      <h1>Terminologi<br>Stoicisme</h1>
+      <p>Stoikisme, seperti halnya filsafat-filsafat besar lainnya, memiliki seperangkat istilah khas yang menggambarkan pandangan dunia dan cara berpikirnya. Istilah-istilah ini bukan sekadar konsep teoritis, melainkan jendela untuk memahami bagaimana para Stoik memandang kehidupan, manusia, dan alam semesta.
+
+Salah satu istilah paling fundamental dalam Stoikisme adalah Logos. Dalam bahasa Yunani, logos berarti “akal” atau “rasionalitas”. Bagi para Stoik, Logos adalah prinsip rasional yang menata seluruh alam semesta. Ia adalah hukum kosmik yang membuat segala sesuatu berjalan teratur. Manusia, sebagai makhluk berakal, memiliki bagian dari Logos dalam dirinya. Karena itulah, hidup sesuai dengan akal — hidup secara rasional dan bijaksana — berarti hidup selaras dengan alam semesta itu sendiri.
+
+Dari pemahaman tentang Logos muncul gagasan tentang Oikeiosis, yaitu proses “penyesuaian diri” atau “pengakuan terhadap keselarasan alam”. Oikeiosis menggambarkan perjalanan manusia dari kepentingan diri menuju kepedulian terhadap orang lain dan dunia. Seiring bertambahnya kebijaksanaan, seorang Stoik belajar bahwa dirinya tidak terpisah dari alam dan sesama manusia, melainkan bagian dari satu kesatuan besar yang disebut Cosmopolis — kota dunia.
+
+Konsep Cosmopolis adalah salah satu sumbangan terbesar Stoikisme terhadap pemikiran politik dan moral. Ia menandakan bahwa setiap manusia adalah warga dunia, bukan hanya warga kota atau negara tertentu. Dalam Cosmopolis, semua orang dianggap setara secara moral karena mereka sama-sama bagian dari tatanan rasional alam semesta. Pandangan ini melahirkan semangat universalitas dan kemanusiaan yang jauh melampaui zamannya, dan kelak menginspirasi pemikiran modern tentang hak asasi manusia.
+
+Lalu ada istilah Apatheia, yang sering disalahartikan sebagai “tidak memiliki emosi”. Padahal, bagi para Stoik, apatheia bukan berarti mati rasa, melainkan keadaan jiwa yang bebas dari emosi negatif yang tidak rasional — seperti amarah, iri, atau ketakutan berlebihan. Dalam kondisi apatheia, seseorang tetap bisa merasakan kasih sayang, ketenangan, dan cinta terhadap sesama, tetapi ia tidak lagi diperbudak oleh dorongan emosional yang mengganggu kebijaksanaan.
+
+Istilah lain yang penting adalah Arete, yang berarti “kebajikan” atau “keunggulan moral”. Bagi para Stoik, Arete adalah satu-satunya hal yang benar-benar baik dan menjadi tujuan utama hidup manusia. Kebajikan ini mencakup empat nilai utama: kebijaksanaan (sophia), keberanian (andreia), keadilan (dikaiosyne), dan pengendalian diri (sophrosyne). Hidup dengan Arete berarti hidup dengan integritas dan harmoni batin, tak peduli seberapa keras dunia di luar.
+
+Dalam kehidupan sehari-hari, para Stoik juga sering menggunakan istilah Eudaimonia, yang bisa diterjemahkan sebagai “kebahagiaan sejati” atau “kesejahteraan jiwa.” Namun, bagi mereka, kebahagiaan bukanlah kesenangan sesaat, melainkan keadaan batin yang stabil dan damai karena hidup sesuai dengan kebajikan dan rasio. Eudaimonia bukan hasil dari keadaan eksternal, melainkan buah dari pikiran yang terkendali dan hati yang seimbang.
+
+Terakhir, ada konsep Amor Fati, meski berasal dari interpretasi Stoik yang kemudian dikembangkan oleh para filsuf modern seperti Nietzsche. Dalam semangat Stoik, Amor Fati berarti mencintai apa pun yang terjadi — bukan sekadar menerimanya dengan pasrah, tetapi menerimanya dengan syukur, seolah-olah setiap peristiwa adalah bagian dari rancangan alam semesta yang sempurna.
+
+Dengan memahami terminologi-terminologi ini, kita mulai melihat Stoikisme bukan sebagai ajaran yang kaku, tetapi sebagai cara berpikir yang hidup, yang membantu manusia menemukan keseimbangan antara logika dan emosi, antara kebebasan pribadi dan harmoni kosmik. Filsafat ini mengajarkan bahwa dunia mungkin tak selalu bisa kita atur, tetapi pikiran — yang menjadi bagian dari Logos — selalu berada di dalam kendali kita.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Self Treatment</h3>
+        <ul>
+          <li><a href="https://share.google/S1iGRQWi5PnxSpY4X">Quotes</a></li>
+          <li><a href="https://share.google/0SoReeLYmrIL4HcDB">Journal</a></li>
+          <li><a href="emosi.html">Emotion</a></li>
+          <li><a href="https://share.google/E9Td4GMqYvGXYUnq0">To Confide</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Tentang Lainnya</h3>
+        <ul>
+          <li><a href="https://share.google/p1vi37iAMvdIAjjX1">Tokoh Masa Sekarang</a></li>
+          <li><a href="https://share.google/qiTwk0tiFtjav94WD">Implementasi Stoicisme Di Masa Sekarang</a></li>
+          <li><a href="https://share.google/7cFbtyfp0rNYIKgIJ">Studi Kasus</a></li>
+          <li><a href="https://share.google/CJbMGdfbSgYSFnf5h">Manfaat</a></li>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Efek logo hover
+    const logo = document.querySelector('.logo');
+    logo.addEventListener('mouseenter', () => logo.style.transform = 'scale(1.1)');
+    logo.addEventListener('mouseleave', () => logo.style.transform = 'scale(1)');
+
+    
+    links.forEach(link => {
+      const href = link.getAttribute('href');
+      if (href && current === href) {
+        link.classList.add('active');
+      }
+
+      // Jika halaman ini adalah bagian dari About
+      if (current.includes('about') || current.includes('stoicisme')) {
+        const aboutLink = document.getElementById('about-link');
+        if (aboutLink) aboutLink.classList.add('active');
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcus Aurelius</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: #000;
+      background-color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Navbar sama seperti sebelumnya */
+    .navbar {
+      background: #000;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+    }
+    .logo {
+      width: 40px;
+      height: 40px;
+      background: url('Assets/21.png') center/cover no-repeat;
+      border-radius: 50%;
+    }
+    .nav-links, .nav-right {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a, .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .nav-links a:hover, .nav-right a:hover {
+      text-decoration: underline;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #111;
+      min-width: 150px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+      border-radius: 4px;
+      z-index: 20;
+    }
+
+    .dropdown-content a {
+      color: white;
+      padding: 10px 12px;
+      display: block;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Back button */
+    .back {
+      display: flex;
+      align-items: center;
+      padding: 40px;
+      font-weight: 700;
+      font-size: 18px;
+      cursor: pointer;
+      gap: 8px;
+      border-bottom: 1px solid #000;
+    }
+
+    .back span {
+      font-size: 22px;
+    }
+
+    /* Detail content */
+    .detail {
+      text-align: center;
+      padding: 40px;
+    }
+
+    .detail img {
+      width: 300px;
+      height: 300px;
+      background: lightgray;
+      object-fit: cover;
+    }
+
+    .detail h1 {
+      font-size: 42px;
+      font-weight: 800;
+      margin: 40px 0 10px;
+    }
+
+    .detail p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 14px;
+      text-align: justify;
+      border-top: 1px solid #000;
+      padding-top: 15px;
+    }
+
+    footer {
+      background: #000;
+      color: white;
+      padding: 40px 20px;
+      margin-top: 60px;
+    }
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+    .footer-section h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+    }
+    .footer-section ul li {
+      margin: 5px 0;
+    }
+    .footer-section ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 12px;
+    }
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+    .circle {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      background: lightgray;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"></div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      
+      <!-- Dropdown About -->
+      <li class="dropdown">
+        <a href="#">About ▾</a>
+        <div class="dropdown-content">
+          <a href="awal.html">Awal</a>
+          <a href="Etika.html">Prinsip Utama Stoicisme</a>
+          <a href="tokoh.html">Tokoh Stoicisme</a>
+          <a href="implem.html">Implementasi Stoicisme</a>
+          <a href="terminologi.html">Terminologi</a>
+          <a href="prinsip.html">Etika</a>
+          <a href="politik.html">Politik Yunani & Stoicisme</a>
+        </div>
+      </li>
+      
+      <li><a href="quote.html">Quote</a></li>
+      <li><a href="library.html">Library</a></li>
+    </ul>
+    <ul class="nav-right">
+      <li><a href="note.html">Note</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- Back Button -->
+  <div class="back" onclick="history.back()">
+    <span> < </span> Back
+  </div>
+
+  <!-- Detail Content -->
+  <div class="detail">
+    <img src="Assets/images (1) - Salin.jpeg" alt="Marcus Aurelius" />
+    <h1>Musonius Rufus</h1>
+    <p>Musonius Rufus — atau secara lengkap Gaius Musonius Rufus — adalah seorang filsuf Stoik Romawi yang hidup pada abad ke-1 Masehi, dan dikenal sebagai guru dari Epictetus, salah satu Stoik terbesar sepanjang masa. Ia sering disebut sebagai “Socrates-nya Romawi” karena cara hidupnya yang sederhana, berprinsip, dan teguh pada nilai-nilai moral.
+
+Musonius Rufus percaya bahwa filsafat bukan untuk dipelajari semata, tetapi untuk dijalani setiap hari. Ia mengajarkan bahwa tujuan utama hidup manusia adalah menjadi baik dan bijaksana, dan hal itu hanya bisa dicapai melalui kebajikan, pengendalian diri, dan keselarasan dengan alam.
+
+Beberapa ajaran khasnya antara lain:
+
+Kesetaraan moral antara pria dan wanita — ia menegaskan bahwa perempuan juga mampu mempelajari filsafat dan hidup dengan kebajikan, pandangan yang sangat maju pada zamannya.
+
+Kesederhanaan hidup — ia menolak kemewahan, menganjurkan pola makan sederhana, dan menganggap penderitaan sebagai latihan moral untuk memperkuat jiwa.
+
+Pendidikan moral sebagai dasar kebahagiaan — bagi Rufus, pengetahuan sejati bukan hanya soal logika atau teori, tetapi tentang membentuk karakter yang kuat dan bijak.
+
+Ia juga dikenal karena keberaniannya menentang tirani. Akibat pandangan dan keteguhannya, ia sempat diasingkan oleh Kaisar Nero, namun tetap mempertahankan sikap Stoik: menerima nasib dengan tenang dan tanpa keluhan.
+
+Ajaran Musonius Rufus menjadi jembatan antara Stoisisme klasik dan praktisisme Epictetus. Ia mewujudkan Stoisisme sebagai filsafat tindakan, bukan hanya renungan — hidup dengan rasio, integritas, dan keberanian moral, bahkan di tengah kesulitan dan ketidakadilan.</p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Self Treatment</h3>
+        <ul>
+          <li><a href="#">Quotes</a></li>
+          <li><a href="#">Journal</a></li>
+          <li><a href="#">Emotion</a></li>
+          <li><a href="#">To Confide</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Tentang Lainnya</h3>
+        <ul>
+          <li><a href="#">Tokoh Masa Sekarang</a></li>
+          <li><a href="#">Implementasi Stoicisme Di Masa Sekarang</a></li>
+          <li><a href="#">Studi Kasus</a></li>
+          <li><a href="#">Manfaat</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Content</h3>
+        <div class="social-icons">
+          <div class="circle"></div>
+          <div class="circle"></div>
+          <div class="circle"></div>
+          <div class="circle"></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

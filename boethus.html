@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcus Aurelius</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: #000;
+      background-color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Navbar sama seperti sebelumnya */
+    .navbar {
+      background: #000;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+    }
+    .logo {
+     width: 40px;
+      height: 40px;
+      background: url('Assets/21.png') center/cover no-repeat;
+      border-radius: 50%;
+    }
+    .nav-links, .nav-right {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a, .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .nav-links a:hover, .nav-right a:hover {
+      text-decoration: underline;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #111;
+      min-width: 150px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+      border-radius: 4px;
+      z-index: 20;
+    }
+
+    .dropdown-content a {
+      color: white;
+      padding: 10px 12px;
+      display: block;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Back button */
+    .back {
+      display: flex;
+      align-items: center;
+      padding: 40px;
+      font-weight: 700;
+      font-size: 18px;
+      cursor: pointer;
+      gap: 8px;
+      border-bottom: 1px solid #000;
+    }
+
+    .back span {
+      font-size: 22px;
+    }
+
+    /* Detail content */
+    .detail {
+      text-align: center;
+      padding: 40px;
+    }
+
+    .detail img {
+      width: 300px;
+      height: 300px;
+      background: lightgray;
+      object-fit: cover;
+    }
+
+    .detail h1 {
+      font-size: 42px;
+      font-weight: 800;
+      margin: 40px 0 10px;
+    }
+
+    .detail p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 14px;
+      text-align: justify;
+      border-top: 1px solid #000;
+      padding-top: 15px;
+    }
+
+    footer {
+      background: #000;
+      color: white;
+      padding: 40px 20px;
+      margin-top: 60px;
+    }
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+    .footer-section h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+    }
+    .footer-section ul li {
+      margin: 5px 0;
+    }
+    .footer-section ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 12px;
+    }
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+    .circle {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      background: lightgray;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"></div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      
+      <!-- Dropdown About -->
+      <li class="dropdown">
+        <a href="#">About ▾</a>
+        <div class="dropdown-content">
+         <a href="awal.html">Awal</a>
+          <a href="Etika.html">Prinsip Utama Stoicisme</a>
+          <a href="tokoh.html">Tokoh Stoicisme</a>
+          <a href="implem.html">Implementasi Stoicisme</a>
+          <a href="terminologi.html">Terminologi</a>
+          <a href="prinsip.html">Etika</a>
+          <a href="politik.html">Politik Yunani & Stoicisme</a>
+        </div>
+      </li>
+      
+      <li><a href="quote.html">Quote</a></li>
+      <li><a href="library.html">Library</a></li>
+    </ul>
+    <ul class="nav-right">
+      <li><a href="note.html">Note</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- Back Button -->
+  <div class="back" onclick="history.back()">
+    <span> < </span> Back
+  </div>
+
+  <!-- Detail Content -->
+  <div class="detail">
+    <img src="Assets/images.jpeg" alt="Marcus Aurelius" />
+    <h1>Boethus of Sidon</h1>
+    <p>Boethus dari Sidon adalah seorang filsuf Stoik yang hidup pada abad ke-2 sebelum Masehi. Ia merupakan murid dari Diogenes dari Babilonia dan dikenal sebagai pemikir yang berani menafsirkan ajaran Stoik dengan cara yang lebih rasional dan bebas. Tidak seperti para Stoik sebelumnya, Boethus menolak gagasan bahwa alam semesta akan berakhir dalam kebakaran besar dan kemudian terlahir kembali. Baginya, dunia bersifat kekal dan terus berlangsung tanpa siklus kehancuran total.
+
+Ia juga memiliki pandangan unik tentang Tuhan. Jika Stoik klasik menganggap Tuhan identik dengan alam semesta, Boethus berpendapat bahwa Tuhan adalah bagian dari dunia, bukan keseluruhannya. Dalam hal etika, ia tetap setia pada prinsip bahwa kebajikan adalah kebaikan tertinggi, tetapi menekankan pentingnya kemampuan berpikir dan peran akal manusia untuk memahami tatanan alam.
+
+Melalui pemikirannya, Boethus membantu mengarahkan Stoisisme ke arah yang lebih rasional dan filosofis, membuka jalan bagi perkembangan pemikiran filsafat berikutnya di dunia Romawi.</p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+         <h3>Self Treatment</h3>
+        <ul>
+          <li><a href="https://share.google/S1iGRQWi5PnxSpY4X">Quotes</a></li>
+          <li><a href="https://share.google/0SoReeLYmrIL4HcDB">Journal</a></li>
+          <li><a href="emosi.html">Emotion</a></li>
+          <li><a href="https://share.google/E9Td4GMqYvGXYUnq0">To Confide</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Tentang Lainnya</h3>
+        <ul>
+          <li><a href="https://share.google/p1vi37iAMvdIAjjX1">Tokoh Masa Sekarang</a></li>
+          <li><a href="https://share.google/qiTwk0tiFtjav94WD">Implementasi Stoicisme Di Masa Sekarang</a></li>
+          <li><a href="https://share.google/7cFbtyfp0rNYIKgIJ">Studi Kasus</a></li>
+          <li><a href="https://share.google/CJbMGdfbSgYSFnf5h">Manfaat</a></li>
+      </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

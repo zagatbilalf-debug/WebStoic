@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stoic dan Politik Yunani</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: #000;
+      background-color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #000;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      width: 40px;
+      height: 40px;
+      background: url('Assets/21.png') center/cover no-repeat;
+      border-radius: 50%;
+    }
+
+    .nav-links, .nav-right {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav-links a, .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover, .nav-right a:hover {
+      text-decoration: underline;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #111;
+      min-width: 150px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+      border-radius: 4px;
+      z-index: 20;
+    }
+
+    .dropdown-content a {
+      color: white;
+      padding: 10px 12px;
+      display: block;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Header Section */
+    .header {
+      padding: 60px 40px 20px 40px;
+    }
+
+    .header h1 {
+      font-size: 36px;
+      font-weight: 800;
+      border-left: 6px solid #000;
+      padding-left: 12px;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    /* Multi-column content */
+    .content {
+      padding: 20px 40px 80px;
+      column-count: 4;
+      column-gap: 40px;
+      text-align: justify;
+      font-size: 14px;
+    }
+
+    @media (max-width: 1200px) {
+      .content {
+        column-count: 3;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .content {
+        column-count: 2;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .content {
+        column-count: 1;
+      }
+      .header h1 {
+        font-size: 28px;
+      }
+    }
+
+    /* Footer */
+    footer {
+      background: #000;
+      color: white;
+      padding: 40px 20px;
+      margin-top: 60px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .footer-section h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-section ul li {
+      margin: 5px 0;
+    }
+
+    .footer-section ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    .footer-section ul li a:hover {
+      color: white;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .circle {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      background: url('https://picsum.photos/40?blur=2') center/cover no-repeat;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"></div>
+    <ul class="nav-links">
+       <li><a href="home.html">Home</a></li>
+      
+      <!-- Dropdown About -->
+      <li class="dropdown">
+        <a href="#">About ▾</a>
+        <div class="dropdown-content">
+          <a href="awal.html">Awal</a>
+          <a href="Etika.html">Prinsip Utama Stoicisme</a>
+          <a href="tokoh.html">Tokoh Stoicisme</a>
+          <a href="implem.html">Implementasi Stoicisme</a>
+          <a href="terminologi.html">Terminologi</a>
+          <a href="prinsip.html">Etika</a>
+          <a href="politik.html">Politik Yunani & Stoicisme</a>
+        </div>
+      </li>
+      
+      <li><a href="quote.html">Quote</a></li>
+      <li><a href="library.html">Library</a></li>
+    </ul>
+    <ul class="nav-right">
+      <li><a href="note.html">Note</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <section class="header">
+    <h1>Stoic dan Politik<br>Yunani</h1>
+  </section>
+
+  <!-- Multi-column Content -->
+  <section class="content">
+    <p>
+      Stoicisme lahir bukan di ruang sunyi, tetapi di tengah hiruk-pikuk polis — kota-negara Yunani yang menjadi pusat kehidupan politik, sosial, dan intelektual pada masa itu. Pendiri Stoicisme, Zeno dari Citium, hidup pada masa ketika nilai-nilai klasik Yunani tentang kehormatan, kebajikan, dan tanggung jawab warga negara masih kuat melekat dalam kehidupan masyarakat. Namun, setelah kekuasaan Yunani melemah dan dunia beralih ke masa Helenistik — di mana kerajaan-kerajaan besar menggantikan kemandirian polis — banyak orang kehilangan arah hidup dan makna keterlibatan politik. Di sinilah Stoicisme muncul sebagai filsafat yang menawarkan ketertiban batin dalam dunia yang kacau.
+    </p>
+    <p>
+      Bagi para filsuf Yunani sebelumnya seperti Plato dan Aristoteles, politik adalah arena utama untuk mencapai kehidupan yang baik (eudaimonia). Manusia dianggap sebagai zoon politikon — makhluk politik yang hanya dapat mencapai kebahagiaan sejati melalui partisipasi aktif dalam kehidupan publik. Namun, Stoicisme menggeser fokus itu dari politik eksternal menuju etika internal, dari pengendalian masyarakat menuju pengendalian diri.
+    </p>
+    <p>
+     Zeno sendiri tetap menganggap manusia sebagai makhluk sosial, tetapi ia memperluas pandangannya. Jika bagi Aristoteles manusia terikat pada polis, maka bagi Zeno, seluruh umat manusia adalah satu komunitas universal, yang disebutnya cosmopolis — “kota dunia.” Dalam pandangan ini, setiap manusia adalah warga dari satu kota besar yang sama: dunia itu sendiri. Pandangan ini melahirkan gagasan awal tentang persaudaraan universal dan kesetaraan moral yang melampaui batas negara, ras, atau status sosial.
+    </p>
+    <p>
+      Meskipun Stoicisme menekankan kehidupan batin, ia tidak menolak peran politik. Para filsuf Stoik seperti Seneca dan Marcus Aurelius justru terlibat langsung dalam kekuasaan — mereka menunjukkan bahwa seorang pemimpin sejati harus menjalankan kekuasaannya dengan kebajikan, keadilan, dan kendali diri. Dalam surat-suratnya, Seneca sering menasihati agar penguasa tidak diperbudak oleh ambisi atau amarah, karena kekuasaan tanpa kebijaksanaan hanya akan membawa kehancuran. Sementara Marcus Aurelius, seorang kaisar sekaligus filsuf, menulis Meditations bukan untuk rakyatnya, melainkan untuk dirinya sendiri — sebagai pengingat agar tetap adil, sabar, dan rendah hati meski berada di puncak kekuasaan.
+    </p>
+    <p>Bagi para Stoik, politik bukan sekadar perebutan kekuasaan, melainkan pelayanan moral terhadap sesama manusia. Seorang pemimpin sejati bukanlah yang paling kuat, tetapi yang paling bijak. Ia harus melihat dirinya bukan sebagai penguasa atas rakyat, tetapi sebagai bagian dari tatanan kosmik yang lebih besar, tempat setiap manusia memiliki peran untuk dijalankan demi kebaikan bersama.</p>
+    <p>Selain itu, konsep Stoik tentang hukum alam (lex naturalis) memiliki pengaruh besar dalam sejarah politik dan hukum dunia Barat. Mereka percaya bahwa terdapat hukum universal yang mengatur semua makhluk hidup — hukum yang tidak dibuat oleh manusia, tetapi oleh rasionalitas alam (Logos). Semua manusia, karena berbagi akal budi yang sama, tunduk pada hukum ini. Gagasan inilah yang kelak menginspirasi konsep hak asasi manusia (human rights) dan kesetaraan moral, yang menjadi fondasi sistem hukum modern.</p>
+    <p>Dalam konteks politik Yunani dan Romawi, Stoicisme menjadi semacam “kompas moral” di tengah keruntuhan nilai-nilai lama. Ketika kekuasaan sering digunakan untuk menindas, Stoicisme mengingatkan bahwa kebajikan dan keadilan harus menjadi dasar pemerintahan. Ketika rakyat kehilangan harapan terhadap sistem yang korup, Stoicisme menanamkan ketenangan dan kekuatan batin agar tidak ikut hanyut dalam keputusasaan.</p>
+<p>Stoicisme, pada akhirnya, menawarkan keseimbangan antara kebebasan individu dan tanggung jawab sosial. Ia mengajarkan bahwa meskipun kita tidak selalu bisa mengubah dunia luar, kita tetap memiliki tanggung jawab moral untuk berbuat baik di dalamnya. Dalam pandangan para Stoik, seorang filsuf sejati tidak lari dari dunia politik, tetapi tetap teguh di dalamnya — membawa nilai kebijaksanaan, kesabaran, dan keadilan di tengah hiruk-pikuk kekuasaan.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+       <h3>Self Treatment</h3>
+        <ul>
+          <li><a href="https://share.google/S1iGRQWi5PnxSpY4X">Quotes</a></li>
+          <li><a href="https://share.google/0SoReeLYmrIL4HcDB">Journal</a></li>
+          <li><a href="emosi.html">Emotion</a></li>
+          <li><a href="https://share.google/E9Td4GMqYvGXYUnq0">To Confide</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Tentang Lainnya</h3>
+        <ul>
+          <li><a href="https://share.google/p1vi37iAMvdIAjjX1">Tokoh Masa Sekarang</a></li>
+          <li><a href="https://share.google/qiTwk0tiFtjav94WD">Implementasi Stoicisme Di Masa Sekarang</a></li>
+          <li><a href="https://share.google/7cFbtyfp0rNYIKgIJ">Studi Kasus</a></li>
+          <li><a href="https://share.google/CJbMGdfbSgYSFnf5h">Manfaat</a></li>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
